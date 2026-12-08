@@ -26,7 +26,6 @@ public class cajero {
         if (!Acceso) {
             System.out.println("cuenta bloqueada");
             drill.close();
-            return;
         }
 
         int jarvischecasaldo;
@@ -71,6 +70,5 @@ public class cajero {
 
         System.out.println("Saldo final: " + saldo);
         System.out.println("Operaciones realizadas: " + procesos);
-        drill.close();
     }
 }
