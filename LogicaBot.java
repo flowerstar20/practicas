@@ -13,7 +13,7 @@ public class LogicaBot {
     int[] existencias = new int[30];
     int n = 0;
 
-    int estado = 0; // 0=inactivo, 1=menu, 2=nom, 3=prec, 4=exist, 5=buscar, 6=vender_nom, 7=vender_cant
+    int estado = 0; 
     String auxNombre = "";
     double auxPrecio = 0;
     int posVenta = -1;
